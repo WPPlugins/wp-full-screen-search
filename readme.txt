@@ -2,45 +2,42 @@
 Contributors: mayankmajeji, ThemeMantis
 Tags: ajax search, custom search, search, search form, wordpress search
 Requires at least: 4.0
-Tested up to: 5.3.2
+Tested up to: 6.5.5
 Requires PHP: 5.2
-Stable tag: 1.0.0
+Stable tag: 1.1
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
-This plugin converts default WordPress search to full screen search overlay form on your WordPress website.
+Turn your site's WordPress search into a full-screen search overlay, with your own colors and placeholder text.
 
 == Description ==
 
-= Easily Enable Full Screen Search On Your WordPress Website =
+WP Full Screen Search turns your site's default WordPress search form into a full-screen overlay. When a visitor clicks into search, the page steps back and the search box takes the whole screen, so they can focus on finding what they came for.
 
-This plugin allows you to add full screen search form to your WordPress website. 
+It works with the search form your theme already uses. There is nothing to place or embed.
 
-A full screen search form reduces distractions for your website visitors and ensures 100% of your customer's focus on the site’s search and product results.
+Under Settings > WP Full Screen Search you can change:
 
-There are simple settings for this plugin which allows you to change background colors and text colors for full screen, search form, and close button. 
-
-Basically this plugin converts default WordPress search forms into full screen search overlay. 
+* The overlay background color
+* The search box background and text colors
+* The placeholder text and its color
+* The close button's colors and shape (round or square)
 
 = Credits =
 
-This plugin is created by <a href="https://mayankmajeji.com/" rel="friend" title="Mayank Majeji">Mayank Majeji</a> and the <a href="http://thememantis.com/" rel="friend" title="ThemeMantis">ThemeMantis</a> team.
+Built and maintained by <a href="https://mayankmajeji.com/" rel="friend" title="Mayank Majeji">Mayank Majeji</a>, co-founder of <a href="https://pluginauditor.com/" rel="friend">Plugin Auditor</a> and <a href="https://unmaskwp.com/" rel="friend">UnmaskWP</a>.
 
-= What's Next =
+= More free plugins by the author =
 
-If you find this plugin useful to add full screen search overlay to your WordPress website, then please leave a good rating. Your feedback will motivate us for good work. 
+* <a href="https://wordpress.org/plugins/ultimate-auditor/">Ultimate Auditor</a>: check the plugins on your site for security and quality issues, from your WordPress admin.
+* <a href="https://wordpress.org/plugins/smart-captcha-alternative-with-cloudflare-turnstile/">Smart CAPTCHA Alternative with Cloudflare Turnstile</a>: stop form spam with Cloudflare Turnstile.
+* <a href="https://wordpress.org/plugins/menupilot/">MenuPilot</a>: import and export menus, with a preview first.
 
-To learn more about WordPress, SEO and Blogging, you can also visit <a href="http://themaverickspirit.com/" rel="friend" title="TheMaverickSpirit">TheMaverickSpirit</a> for tutorials and guides on topics like:
-
-* <a href="https://themaverickspirit.com/cheap-email-marketing-services/" rel="friend" title="Cheap Email Marketing Services">Cheap Email Marketing Services</a>
-* <a href="https://themaverickspirit.com/high-domain-authority-dofollow-backlinks-website-lists-bloggers/" rel="friend" title="List of High DA PA Websites">List of High DA PA Websites</a>
-* <a href="https://themaverickspirit.com/best-amazon-affiliate-wordpress-themes/" rel="friend" title="Amazon Affiliate WordPress Themes">Amazon Affiliate WordPress Themes</a>
-
-...and many more <a href="https://themaverickspirit.com/category/wordpress-tutorials/" rel="friend" title="WordPress Tutorials">WordPress tutorials</a>.
+If this plugin helps you, a rating on WordPress.org helps others find it.
 
 == Installation ==
 
-1. Install WP Full Screen Search plugin by uploading the `wp-full-screen-search` directory to the `/wp-content/plugins/` directory. (See instructions on <a href="https://themaverickspirit.com/install-wordpress-plugin/" rel="friend">how to install a WordPress plugin</a>.)
+1. Install WP Full Screen Search plugin by uploading the `wp-full-screen-search` directory to the `/wp-content/plugins/` directory.
 2. Activate WP Full Screen Search through the `Plugins` menu in WordPress.
 3. Change Colors from `Settings > WP Full Screen Search` menu (Optional Step).
 4. Navigate to your WordPress website and click on the WordPress search form to see the magic.
@@ -52,30 +49,26 @@ To learn more about WordPress, SEO and Blogging, you can also visit <a href="htt
 
 == Frequently Asked Questions ==
 
-= How to use WP Full Screen Search on my WordPress website? =
+= How do I use it? =
 
-All you need to do is to activate WP Full Screen Search plugin and sit back. It will automatically convert your website's default WordPress search form to full screen search overlay forms. 
+Activate the plugin. Your site's search form opens as a full-screen overlay straight away. Colors and placeholder text are optional, under Settings > WP Full Screen Search.
 
-= Can I change background and text colors of full screen overlay form? =
+= Can I change the colors? =
 
-Yes. You can easily change background and text colors from plugin's settings page. 
+Yes. You can set the overlay background, the search box background and text, the placeholder and the close button colors from the settings page.
 
-= Can I change placeholder text of full screen search overlay? =
+= Can I change the placeholder text? =
 
-Yes. You can change placeholder text from the settings page.
-
-
-== Notes ==
-WP Full Screen Search is the easiest way to add full screen search overlay to your WordPress website by simply activating the plugin. 
-
-We've done these simple tricks in all of our websites and wanted to share it with everyone, specially bloggers, beginners, and non-technical users.
-
-I hope you will find WP Full Screen Search Plugin useful to add full screen search form to your WordPress website. 
-
-Thank you
-Mayank Majeji
+Yes, from the same settings page.
 
 == Changelog ==
 
 = 1.0 =
 * Initial version
+
+= 1.0.1 =
+* Bug fixed
+* Tested with WordPress version 6.5.3
+
+= 1.1 =
+* Escaped output to enhance security
